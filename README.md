@@ -34,14 +34,9 @@ I enjoy exploring new technologies, tackling challenging problems, and continuou
 
 ### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=asalkhat&include_all_commits=true&show_icons=true&hide=contribs&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&rank_icon=github&number_format=long](https://github-readme-stats.vercel.app/api?username=asalkhat\&include_all_commits=true\&show_icons=true\&hide=contribs\&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage\&theme=transparent\&hide_border=true\&rank_icon=github\&number_format=long)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=asalkhat&layout=donut&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=asalkhat\&layout=donut\&langs_count=8\&size_weight=0.5\&count_weight=0.5\&theme=transparent\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=asalkhat&include_all_commits=true&show_icons=true&hide=contribs&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&rank_icon=github&number_format=long](https://github-readme-stats.vercel.app/api?username=asalkhat\&include_all_commits=true\&show_icons=true\&hide=contribs\&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage\&theme=transparent\&hide_border=true\&rank_icon=github\&number_format=long)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=asalkhat&layout=donut&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=asalkhat\&layout=donut\&langs_count=8\&size_weight=0.5\&count_weight=0.5\&theme=transparent\&hide_border=true)" /> \</p>
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=asalkhat&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=asalkhat\&theme=transparent\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=asalkhat&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=asalkhat\&theme=transparent\&hide_border=true)" /> \</p>
 
 ### 🌱 Currently
 
