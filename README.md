@@ -35,12 +35,30 @@ I enjoy exploring new technologies, tackling challenging problems, and continuou
 
 ### 🚀 42 Projects
 
+#### Milestone 1
+
 | Project | Description | Language |
 |---|---|---|
 | [Libft](https://github.com/asalkhat/Libft) | Building a custom C library | C |
+
+#### Milestone 2
+
+| Project | Description | Language |
+|---|---|---|
 | [Printf](https://github.com/asalkhat/Printf) | Recreating the printf function | C |
 | [GetNextLine](https://github.com/asalkhat/GetNextLine) | Reading files line by line | C |
+
+#### Milestone 3
+
+| Project | Description | Language |
+|---|---|---|
 | [Pushswap](https://github.com/asalkhat/Pushswap) | Stack sorting algorithms and optimization | C |
+
+#### Milestone 4
+
+| Project | Description | Language |
+|---|---|---|
+| [Growing Code](https://github.com/asalkhat/Growing-Code) | Introduction to Python fundamentals through practical programming exercises | Python |
 
 ### 📊 GitHub Statistics
 
