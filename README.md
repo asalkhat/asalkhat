@@ -1,7 +1,7 @@
 
 # Hey, I'm Asem! 👋
 
-🎓 **Computer Engineering Student | 42 Core Student** 🇯🇴
+🎓 **Computer Engineering Student | 42 Core Student | C, C++ & Python 💻** 
 
 I'm passionate about software development, problem-solving, and understanding how things work under the hood.
 
