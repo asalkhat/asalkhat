@@ -43,6 +43,9 @@ I enjoy exploring new technologies, tackling challenging problems, and continuou
 | [GetNextLine](https://github.com/asalkhat/GetNextLine) | Reading files line by line | C |
 | [Pushswap](https://github.com/asalkhat/Pushswap) | Stack sorting algorithms and optimization | C |
 | [Growing Code](https://github.com/asalkhat/Growing-Code) | Python fundamentals and object-oriented programming | Python |
+| [Code Cultivation](https://github.com/asalkhat/CodeCultivation) | Python basics, classes, and objects through practical garden exercises | Python |
+| [Garden Guardian](https://github.com/asalkhat/Garden-Guardian/) | Exploring Python exception handling, custom errors, and resilient data pipelines for smart agriculture | Python |
+
 
 ### 📊 GitHub Statistics
 
